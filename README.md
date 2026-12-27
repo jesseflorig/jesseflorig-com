@@ -21,6 +21,7 @@ count. Each prints the candidate SHA-256 on success.
 | Script | Target | Additional arguments |
 | --- | --- | --- |
 | `checks/gradient.py` | `style.css` | None |
+| `checks/reduced_motion.py` | `style.css` | None |
 | `checks/source_link.py` | `index.html` | Previous and expected repository URLs |
 | `checks/resume_label.py` | `index.html` | Expected local PDF filename |
 

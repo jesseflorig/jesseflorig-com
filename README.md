@@ -11,3 +11,20 @@ A static site designed to be a minimal & responsive landing page for hosting my 
 
 *This page intentionally excludes JavaScript. Please refer to [my GitHub account](https://github.com/jesseflorig) for more projects*
 
+
+## Project checks
+
+Run `python3 -B -m unittest` from the repository root. The scripts in
+`checks/` verify a single candidate against its original SHA-256 and byte
+count. Each prints the candidate SHA-256 on success.
+
+| Script | Target | Additional arguments |
+| --- | --- | --- |
+| `checks/gradient.py` | `style.css` | None |
+| `checks/reduced_motion.py` | `style.css` | None |
+| `checks/source_link.py` | `index.html` | Previous and expected repository URLs |
+| `checks/resume_label.py` | `index.html` | Expected local PDF filename |
+
+For a link edit, approve only the exact anchor replacement and pin linked
+assets separately. Check keyboard access, rendered layout and contrast in a
+browser before merging. The script checks alone cannot establish accessibility.
